@@ -1,0 +1,10 @@
+{
+  "name": "mcp-sentiment-azure",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12-bookworm",
+  "features": {
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {},
+    "ghcr.io/devcontainers/features/azure-cli:1": {}
+  },
+  "forwardPorts": [7860],
+  "postCreateCommand": "pip install -r server/requirements.txt"
+}
